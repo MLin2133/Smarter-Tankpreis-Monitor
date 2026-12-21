@@ -136,7 +136,9 @@ Künftige Updates lassen sich auf drei Wegen ohne USB-Kabel einspielen:
 ## ☕ Unterstützung
 
 Wenn dir dieses Projekt gefällt, du es erfolgreich nachgebaut hast und meine Arbeit freiwillig mit einem Kaffee unterstützen möchtest, freue ich mich sehr darüber:
+
 [![GitHub Sponsors – Kaffee spendieren](https://img.shields.io/badge/GitHub%20Sponsors-Kaffee%20spendieren-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/MLin2133)
+
 ---
 
 ## ⚠️ Haftungsausschluss & Sicherheitshinweis
