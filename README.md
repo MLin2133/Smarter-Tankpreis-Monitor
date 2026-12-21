@@ -53,7 +53,7 @@ Bitte installiere folgende Bibliotheken über den Arduino Bibliotheksverwalter:
 ## 🚀 Installation & Ersteinrichtung
 
 ### 1. Dateien vorbereiten & flashen
-1. Flashe die Datei Aktienkurs_Final.ino.bin auf deinen ESP8266.
+1. Flashe die Datei Tankpreis_Monitor_Final.ino.bin auf deinen ESP8266.
 2. Stelle sicher, dass sich die zugehörige Header-Datei **`bootscreen.h`** im selben Sketch-Ordner befindet.
 3. Wähle dein ESP8266-Board unter **Werkzeuge → Board** (z. B. *NodeMCU 1.0 (ESP-12E Module)* oder *LOLIN(WEMOS) D1 R2 & mini* mit z. B. `4MB (FS:2MB OTA:~1019KB)`).
 4. Kompiliere den Sketch und lade ihn per USB auf deinen ESP8266.
