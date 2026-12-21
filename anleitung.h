@@ -121,4 +121,3 @@ B. Stromversorgung & Hinweise zum Aufbau
 - Display-Ausrichtung: Falls das Display auf dem Kopf steht, in der Hauptdatei bei der Initialisierung von u8g2 zwischen U8G2_R0 (0 Grad) und U8G2_R2 (180 Grad) wechseln.
 - Hardware-Kompatibilitaet: Die Pin-Belegung von OLED, Drehgeber und Buzzer ist zu 100 % identisch mit dem Strompreis-Monitor – du kannst das Gehaeuse und die Platine direkt weiterverwenden.
 */
-
