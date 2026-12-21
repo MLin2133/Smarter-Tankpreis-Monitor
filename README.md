@@ -60,7 +60,7 @@ Bitte installiere folgende Bibliotheken über den Arduino Bibliotheksverwalter:
 
 ### 2. Kostenlosen Tankerkönig API-Key besorgen
 1. Besuche die offizielle Registrierungsseite von Tankerkönig:  
-   👉 **[Tankerkönig API-Key kostenlos beantragen](https://tankerkoenig.de)**
+   👉 **[Tankerkönig API-Key kostenlos beantragen](https://onboarding.tankerkoenig.de)**
 2. Fülle das Formular aus (Kategorie z. B. *Anderes Home-Automation-System* oder *private Website*).
 3. Nach kurzer Prüfung erhältst du deinen 36-stelligen persönlichen API-Key per E-Mail.
 
