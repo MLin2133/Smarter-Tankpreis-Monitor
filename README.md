@@ -54,9 +54,9 @@ Bitte installiere folgende Bibliotheken über den Arduino Bibliotheksverwalter:
 
 ### 1. Dateien vorbereiten & flashen
 1. Flashe die Datei Tankpreis_Monitor_Final.ino.bin auf deinen ESP8266.
-2. Stelle sicher, dass sich die zugehörige Header-Datei **`bootscreen.h`** im selben Sketch-Ordner befindet.
-3. Wähle dein ESP8266-Board unter **Werkzeuge → Board** (z. B. *NodeMCU 1.0 (ESP-12E Module)* oder *LOLIN(WEMOS) D1 R2 & mini* mit z. B. `4MB (FS:2MB OTA:~1019KB)`).
-4. Kompiliere den Sketch und lade ihn per USB auf deinen ESP8266.
+2. Verbinde dich nach dem Start mit dem WLAN-Hotspot Tankpreis-Setup (ohne Passwort) und hinterlege unter http://192.168.4.1 deine Heimnetz-Zugangsdaten.
+3. Öffne anschließend im Browser http://aktien.local (oder die auf dem OLED-Display unter WLAN-INFO angezeigte IP-Adresse).
+4. Lege im Einrichtungs-Assistenten dein Admin-/OTA-Passwort, die Datenquelle (Yahoo Finance ohne Key oder Finnhub mit Key), deine 3 Aktien-Symbole (z. B. SIE.DE, ENR.DE, SHL.DE) sowie optional deinen ntfy-Kanal fest und klicke auf „Einrichtung abschließen & starten“.
 
 ### 2. Kostenlosen Tankerkönig API-Key besorgen
 1. Besuche die offizielle Registrierungsseite von Tankerkönig:  
