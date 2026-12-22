@@ -63,7 +63,7 @@ Du musst den Quellcode **nicht** bearbeiten oder neu kompilieren. Alle Einstellu
 
 ### Option 2: Fertige `.bin`-Datei herunterladen (für manuelles Flashen oder Browser-Update)
 Falls du die Firmware lieber manuell einspielen möchtest, kannst du die aktuellste `.bin`-Datei direkt aus dem zentralen Firmware-Ordner herunterladen:
-* 📥 **Direkt-Download:** [`tankpreis.bin` herunterladen](https://github.com/MLin2133/Smart-Pro-Flasher/raw/main/firmware/tankpreis.bin)
+* 📥 **Direkt-Download:** (https://github.com/MLin2133/Smart-Pro-Flasher/raw/main/firmware/tankpreis.bin)
 
 ### Ersteinrichtung nach dem Flashen
 1. Verbinde dich nach dem Neustart mit dem offenen WLAN-Hotspot **`Tankpreis-Setup`** und hinterlege im Portal (`http://192.168.4.1`) dein 2,4-GHz-Heimnetz.
