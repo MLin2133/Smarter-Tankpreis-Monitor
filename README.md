@@ -54,11 +54,20 @@ Bitte installiere folgende Bibliotheken über den Arduino Bibliotheksverwalter:
 
 ## 🚀 Installation & Ersteinrichtung
 
-### 1. Dateien vorbereiten & flashen
-1. Flashe die fertige Datei **`Tankpreis_Monitor_Final.ino.bin`** auf deinen ESP8266 *(oder öffne die `.ino`-Datei zusammen mit **`bootscreen.h`** im selben Ordner in der Arduino IDE und lade den Sketch per USB hoch)*.
-2. Verbinde dich nach dem Start mit dem WLAN-Hotspot **`Tankpreis-Setup`** (ohne Passwort) und hinterlege unter **`http://192.168.4.1`** deine Heimnetz-Zugangsdaten.
-3. Öffne anschließend im Browser **`http://benzin.local`** (oder die auf dem OLED-Display unter *WLAN-INFO* angezeigte IP-Adresse).
-4. Lege im Einrichtungs-Assistenten dein Admin-/OTA-Passwort, deinen Tankerkönig API-Key, deine 4 Favoriten-Tankstellen sowie optional deinen ntfy-Kanal fest und klicke auf **„Einrichtung abschließen & starten“**.
+Du musst den Quellcode **nicht** bearbeiten oder neu kompilieren. Alle Einstellungen (WLAN, API-Keys, Passwörter, Grenzwerte und `ntfy`-Push-Kanäle) werden nach dem Flashen bequem im Browser eingerichtet.
+
+### 1-Klick-Installation im Browser
+1. Öffne den **[Circuit Boards & Grain Web-Flasher](https://mlin2133.github.io/Smart-Pro-Flasher/)** mit **Google Chrome**, **Microsoft Edge** oder **Brave**.
+2. Verbinde deinen **Wemos D1 Mini (ESP8266)** per Daten-USB-Kabel mit dem Computer *(bei der **Smarten Spardose Pro** vorher `RX`/`TX` kurz abziehen)*.
+3. Wähle dieses Projekt aus dem Dropdown-Menü, klicke auf **„Firmware jetzt per USB flashen“** und wähle den USB-COM-Port (`CH340` / `CP2102`) aus.
+
+### Option 2: Fertige `.bin`-Datei herunterladen (für manuelles Flashen oder Browser-Update)
+Falls du die Firmware lieber manuell einspielen möchtest, kannst du die aktuellste `.bin`-Datei direkt aus dem zentralen Firmware-Ordner herunterladen:
+* 📥 **Direkt-Download:** [`DATEINAME.bin` herunterladen]([RAW_URLDATEINAME.bin](https://github.com + /MLin2133/Smart-Pro-Flasher/raw/main/firmware/))
+
+### Ersteinrichtung nach dem Flashen
+1. Verbinde dich nach dem Neustart mit dem offenen WLAN-Hotspot **`HOTSPOT-NAME`** und hinterlege im Portal (`http://192.168.4.1`) dein 2,4-GHz-Heimnetz.
+2. Öffne anschließend **`http://LOCAL-NAME.local`** im Browser und durchlaufe den **Ersteinrichtungs-Assistenten**.
 
 ### 2. Kostenlosen Tankerkönig API-Key besorgen
 1. Besuche die offizielle Registrierungsseite von [Tankerkönig](https://tankerkoenig.de "Tankerkönig API-Key beantragen"):  
