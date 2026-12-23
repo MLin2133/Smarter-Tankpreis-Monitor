@@ -1,6 +1,6 @@
 # ⛽ Smarter Tankpreis Pro (ESP8266)
 
-Ein autarker, smarter Tankpreis-Monitor für den **ESP8266**, der aktuelle Kraftstoffpreise über die **Tankerkönig-API** abruft, auf einem **1,3" SH1106 OLED-Display** darstellt, per **Drehencoder (KY-040)** bedient wird und ein umfangreiches **Web-Dashboard** inkl. Preisanalyse, Tank-Buchführung und Push-Benachrichtigungen (**ntfy**) bereitstellt.
+Ein autarker, smarter Tankpreis-Monitor für den **ESP8266**, der aktuelle Kraftstoffpreise über die **Tankerkönig-API** abruft, auf einem **OLED-Display (1,3" SH1106)** darstellt, per **Drehencoder (KY-040)** bedient wird und ein umfangreiches **Web-Dashboard** inkl. Preisanalyse, Tank-Buchführung und Push-Benachrichtigungen (**ntfy**) bereitstellt.
 
 ---
 
